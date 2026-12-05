@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T16:10:08.521Z",
+  "generatedAt": "2026-12-05T22:43:32.625Z",
   "type": "static-snapshot",
   "groups": {
     "sectors": {
@@ -184,7 +184,7 @@
       ],
       "available": 16,
       "fresh": 16,
-      "updatedAt": "2026-12-05T16:10:08.964Z",
+      "updatedAt": "2026-12-05T22:43:32.962Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -391,7 +391,7 @@
       ],
       "available": 18,
       "fresh": 18,
-      "updatedAt": "2026-12-05T16:10:09.024Z",
+      "updatedAt": "2026-12-05T22:43:32.972Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1027,7 +1027,7 @@
       ],
       "available": 57,
       "fresh": 57,
-      "updatedAt": "2026-12-05T16:10:09.089Z",
+      "updatedAt": "2026-12-05T22:43:33.228Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1106,7 +1106,7 @@
           "price": 460,
           "change": -1.0752688172043001,
           "previous": 465,
-          "time": null,
+          "time": 1796510400,
           "currency": "",
           "source": "CNBC"
         },
@@ -1139,7 +1139,7 @@
           "price": 583,
           "change": -1.1026293469041604,
           "previous": 589.5,
-          "time": null,
+          "time": 1796510430,
           "currency": "",
           "source": "CNBC"
         },
@@ -1150,7 +1150,7 @@
           "price": 1258,
           "change": -0.31695721077654726,
           "previous": 1262,
-          "time": null,
+          "time": 1796510401,
           "currency": "",
           "source": "CNBC"
         },
@@ -1168,148 +1168,7 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-05T16:10:09.242Z",
-      "source": "CNBC",
-      "status": "complete"
-    },
-    "forex": {
-      "quotes": [
-        {
-          "id": "eurusd",
-          "name": "EUR / USD",
-          "symbol": "EURUSD=X",
-          "price": 1.0826,
-          "change": 0,
-          "previous": 1.0826,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "gbpusd",
-          "name": "GBP / USD",
-          "symbol": "GBPUSD=X",
-          "price": 1.2986,
-          "change": 0,
-          "previous": 1.2986,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdjpy",
-          "name": "USD / JPY",
-          "symbol": "JPY=X",
-          "price": 160.7,
-          "change": 0,
-          "previous": 160.7,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdchf",
-          "name": "USD / CHF",
-          "symbol": "CHF=X",
-          "price": 0.8525,
-          "change": 0,
-          "previous": 0.8525,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "audusd",
-          "name": "AUD / USD",
-          "symbol": "AUDUSD=X",
-          "price": 0.6583,
-          "change": 0,
-          "previous": 0.6583,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdcny",
-          "name": "USD / CNY",
-          "symbol": "CNY=X",
-          "price": 6.6701,
-          "change": 0,
-          "previous": 6.6701,
-          "time": 1796377020,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdinr",
-          "name": "USD / INR",
-          "symbol": "INR=X",
-          "price": 92.97,
-          "change": 0,
-          "previous": 92.97,
-          "time": 1796410920,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "eurgbp",
-          "name": "EUR / GBP",
-          "symbol": "EURGBP=X",
-          "price": 0.8335,
-          "change": 0,
-          "previous": 0.8335,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "eurjpy",
-          "name": "EUR / JPY",
-          "symbol": "EURJPY=X",
-          "price": 173.97,
-          "change": 0,
-          "previous": 173.97,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "nzdusd",
-          "name": "NZD / USD",
-          "symbol": "NZDUSD=X",
-          "price": 0.5379,
-          "change": 0,
-          "previous": 0.5379,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdcad",
-          "name": "USD / CAD",
-          "symbol": "CAD=X",
-          "price": 1.4234,
-          "change": 0,
-          "previous": 1.4234,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdsek",
-          "name": "USD / SEK",
-          "symbol": "SEK=X",
-          "price": 10.3654,
-          "change": 0,
-          "previous": 10.3654,
-          "time": 1796421540,
-          "currency": "",
-          "source": "CNBC"
-        }
-      ],
-      "available": 12,
-      "fresh": 12,
-      "updatedAt": "2026-12-05T16:10:09.288Z",
+      "updatedAt": "2026-12-05T22:43:33.328Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1472,7 +1331,148 @@
       ],
       "available": 14,
       "fresh": 14,
-      "updatedAt": "2026-12-05T16:10:09.603Z",
+      "updatedAt": "2026-12-05T22:43:33.355Z",
+      "source": "CNBC",
+      "status": "complete"
+    },
+    "forex": {
+      "quotes": [
+        {
+          "id": "eurusd",
+          "name": "EUR / USD",
+          "symbol": "EURUSD=X",
+          "price": 1.0826,
+          "change": 0,
+          "previous": 1.0826,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "gbpusd",
+          "name": "GBP / USD",
+          "symbol": "GBPUSD=X",
+          "price": 1.2986,
+          "change": 0,
+          "previous": 1.2986,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdjpy",
+          "name": "USD / JPY",
+          "symbol": "JPY=X",
+          "price": 160.7,
+          "change": 0,
+          "previous": 160.7,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdchf",
+          "name": "USD / CHF",
+          "symbol": "CHF=X",
+          "price": 0.8525,
+          "change": 0,
+          "previous": 0.8525,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "audusd",
+          "name": "AUD / USD",
+          "symbol": "AUDUSD=X",
+          "price": 0.6583,
+          "change": 0,
+          "previous": 0.6583,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdcny",
+          "name": "USD / CNY",
+          "symbol": "CNY=X",
+          "price": 6.6701,
+          "change": 0,
+          "previous": 6.6701,
+          "time": 1796377020,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdinr",
+          "name": "USD / INR",
+          "symbol": "INR=X",
+          "price": 92.97,
+          "change": 0,
+          "previous": 92.97,
+          "time": 1796410920,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "eurgbp",
+          "name": "EUR / GBP",
+          "symbol": "EURGBP=X",
+          "price": 0.8335,
+          "change": 0,
+          "previous": 0.8335,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "eurjpy",
+          "name": "EUR / JPY",
+          "symbol": "EURJPY=X",
+          "price": 173.97,
+          "change": 0,
+          "previous": 173.97,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "nzdusd",
+          "name": "NZD / USD",
+          "symbol": "NZDUSD=X",
+          "price": 0.5379,
+          "change": 0,
+          "previous": 0.5379,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdcad",
+          "name": "USD / CAD",
+          "symbol": "CAD=X",
+          "price": 1.4234,
+          "change": 0,
+          "previous": 1.4234,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdsek",
+          "name": "USD / SEK",
+          "symbol": "SEK=X",
+          "price": 10.3654,
+          "change": 0,
+          "previous": 10.3654,
+          "time": 1796421540,
+          "currency": "",
+          "source": "CNBC"
+        }
+      ],
+      "available": 12,
+      "fresh": 12,
+      "updatedAt": "2026-12-05T22:43:33.532Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1624,7 +1624,7 @@
       ],
       "available": 13,
       "fresh": 13,
-      "updatedAt": "2026-12-05T16:10:10.027Z",
+      "updatedAt": "2026-12-05T22:43:33.646Z",
       "source": "CNBC",
       "status": "complete"
     }
