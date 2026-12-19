@@ -1,8 +1,193 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T17:56:42.453Z",
+  "generatedAt": "2026-12-19T21:06:48.720Z",
   "type": "static-snapshot",
   "groups": {
+    "sectors": {
+      "quotes": [
+        {
+          "id": "technology",
+          "name": "Tecnologia",
+          "symbol": "XLK",
+          "price": 168.27,
+          "change": 1.6860043509789868,
+          "previous": 165.48,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "finance",
+          "name": "Finanza",
+          "symbol": "XLF",
+          "price": 54.91,
+          "change": 1.2165898617511495,
+          "previous": 54.25,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "energy",
+          "name": "Energia",
+          "symbol": "XLE",
+          "price": 60.05,
+          "change": 2.3172601806099813,
+          "previous": 58.69,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "healthcare",
+          "name": "Sanità",
+          "symbol": "XLV",
+          "price": 178.04,
+          "change": 0.13498312710908955,
+          "previous": 177.8,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "industrial",
+          "name": "Industria",
+          "symbol": "XLI",
+          "price": 165.98,
+          "change": 1.4299682229283794,
+          "previous": 163.64,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "consumer",
+          "name": "Consumi discrezionali",
+          "symbol": "XLY",
+          "price": 117.67,
+          "change": 2.0024271844660158,
+          "previous": 115.36,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "staples",
+          "name": "Beni essenziali",
+          "symbol": "XLP",
+          "price": 89.14,
+          "change": 1.2724380822540349,
+          "previous": 88.02,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "utilities",
+          "name": "Utilities",
+          "symbol": "XLU",
+          "price": 42.97,
+          "change": 0.5852059925093522,
+          "previous": 42.72,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "realestate",
+          "name": "Immobiliare",
+          "symbol": "XLRE",
+          "price": 44.3,
+          "change": 0.2035738520696606,
+          "previous": 44.21,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "materials",
+          "name": "Materiali",
+          "symbol": "XLB",
+          "price": 48.96,
+          "change": 1.0109345987208584,
+          "previous": 48.47,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "communications",
+          "name": "Comunicazioni",
+          "symbol": "XLC",
+          "price": 113.99,
+          "change": 2.5827933765298683,
+          "previous": 111.12,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "semis",
+          "name": "Semiconduttori",
+          "symbol": "SMH",
+          "price": 470.61,
+          "change": 0.49756555906723676,
+          "previous": 468.28,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "biotech",
+          "name": "Biotecnologie",
+          "symbol": "XBI",
+          "price": 158.43,
+          "change": -1.3020184400697743,
+          "previous": 160.52,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "cleanenergy",
+          "name": "Energia pulita",
+          "symbol": "ICLN",
+          "price": 14.89,
+          "change": -0.20107238605897582,
+          "previous": 14.92,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "aerospace",
+          "name": "Difesa e aerospazio",
+          "symbol": "ITA",
+          "price": 73.25,
+          "change": 2.447552447552437,
+          "previous": 71.5,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "banks",
+          "name": "Banche regionali",
+          "symbol": "KRE",
+          "price": 61.19,
+          "change": -0.22827327572150224,
+          "previous": 61.33,
+          "time": 1797552000,
+          "currency": "",
+          "source": "CNBC"
+        }
+      ],
+      "available": 16,
+      "fresh": 16,
+      "updatedAt": "2026-12-19T21:06:49.001Z",
+      "source": "CNBC",
+      "status": "complete"
+    },
     "stocks": {
       "quotes": [
         {
@@ -635,192 +820,7 @@
       ],
       "available": 57,
       "fresh": 57,
-      "updatedAt": "2026-12-19T17:56:43.031Z",
-      "source": "CNBC",
-      "status": "complete"
-    },
-    "sectors": {
-      "quotes": [
-        {
-          "id": "technology",
-          "name": "Tecnologia",
-          "symbol": "XLK",
-          "price": 168.27,
-          "change": 1.6860043509789868,
-          "previous": 165.48,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "finance",
-          "name": "Finanza",
-          "symbol": "XLF",
-          "price": 54.91,
-          "change": 1.2165898617511495,
-          "previous": 54.25,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "energy",
-          "name": "Energia",
-          "symbol": "XLE",
-          "price": 60.05,
-          "change": 2.3172601806099813,
-          "previous": 58.69,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "healthcare",
-          "name": "Sanità",
-          "symbol": "XLV",
-          "price": 178.04,
-          "change": 0.13498312710908955,
-          "previous": 177.8,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "industrial",
-          "name": "Industria",
-          "symbol": "XLI",
-          "price": 165.98,
-          "change": 1.4299682229283794,
-          "previous": 163.64,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "consumer",
-          "name": "Consumi discrezionali",
-          "symbol": "XLY",
-          "price": 117.67,
-          "change": 2.0024271844660158,
-          "previous": 115.36,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "staples",
-          "name": "Beni essenziali",
-          "symbol": "XLP",
-          "price": 89.14,
-          "change": 1.2724380822540349,
-          "previous": 88.02,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "utilities",
-          "name": "Utilities",
-          "symbol": "XLU",
-          "price": 42.97,
-          "change": 0.5852059925093522,
-          "previous": 42.72,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "realestate",
-          "name": "Immobiliare",
-          "symbol": "XLRE",
-          "price": 44.3,
-          "change": 0.2035738520696606,
-          "previous": 44.21,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "materials",
-          "name": "Materiali",
-          "symbol": "XLB",
-          "price": 48.96,
-          "change": 1.0109345987208584,
-          "previous": 48.47,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "communications",
-          "name": "Comunicazioni",
-          "symbol": "XLC",
-          "price": 113.99,
-          "change": 2.5827933765298683,
-          "previous": 111.12,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "semis",
-          "name": "Semiconduttori",
-          "symbol": "SMH",
-          "price": 470.61,
-          "change": 0.49756555906723676,
-          "previous": 468.28,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "biotech",
-          "name": "Biotecnologie",
-          "symbol": "XBI",
-          "price": 158.43,
-          "change": -1.3020184400697743,
-          "previous": 160.52,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "cleanenergy",
-          "name": "Energia pulita",
-          "symbol": "ICLN",
-          "price": 14.89,
-          "change": -0.20107238605897582,
-          "previous": 14.92,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "aerospace",
-          "name": "Difesa e aerospazio",
-          "symbol": "ITA",
-          "price": 73.25,
-          "change": 2.447552447552437,
-          "previous": 71.5,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "banks",
-          "name": "Banche regionali",
-          "symbol": "KRE",
-          "price": 61.19,
-          "change": -0.22827327572150224,
-          "previous": 61.33,
-          "time": 1797552000,
-          "currency": "",
-          "source": "CNBC"
-        }
-      ],
-      "available": 16,
-      "fresh": 16,
-      "updatedAt": "2026-12-19T17:56:43.062Z",
+      "updatedAt": "2026-12-19T21:06:49.176Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1027,7 +1027,7 @@
       ],
       "available": 18,
       "fresh": 18,
-      "updatedAt": "2026-12-19T17:56:43.151Z",
+      "updatedAt": "2026-12-19T21:06:49.274Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1190,148 +1190,7 @@
       ],
       "available": 14,
       "fresh": 14,
-      "updatedAt": "2026-12-19T17:56:43.251Z",
-      "source": "CNBC",
-      "status": "complete"
-    },
-    "forex": {
-      "quotes": [
-        {
-          "id": "eurusd",
-          "name": "EUR / USD",
-          "symbol": "EURUSD=X",
-          "price": 1.0665,
-          "change": 0,
-          "previous": 1.0665,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "gbpusd",
-          "name": "GBP / USD",
-          "symbol": "GBPUSD=X",
-          "price": 1.2771,
-          "change": 0,
-          "previous": 1.2771,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdjpy",
-          "name": "USD / JPY",
-          "symbol": "JPY=X",
-          "price": 161.78,
-          "change": 0,
-          "previous": 161.78,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdchf",
-          "name": "USD / CHF",
-          "symbol": "CHF=X",
-          "price": 0.8691,
-          "change": 0,
-          "previous": 0.8691,
-          "time": 1797631200,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "audusd",
-          "name": "AUD / USD",
-          "symbol": "AUDUSD=X",
-          "price": 0.646,
-          "change": 0,
-          "previous": 0.646,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdcny",
-          "name": "USD / CNY",
-          "symbol": "CNY=X",
-          "price": 6.703,
-          "change": 0,
-          "previous": 6.703,
-          "time": 1797596280,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdinr",
-          "name": "USD / INR",
-          "symbol": "INR=X",
-          "price": 92.305,
-          "change": 0,
-          "previous": 92.305,
-          "time": 1797588120,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "eurgbp",
-          "name": "EUR / GBP",
-          "symbol": "EURGBP=X",
-          "price": 0.835,
-          "change": 0,
-          "previous": 0.835,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "eurjpy",
-          "name": "EUR / JPY",
-          "symbol": "EURJPY=X",
-          "price": 172.54,
-          "change": 0,
-          "previous": 172.54,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "nzdusd",
-          "name": "NZD / USD",
-          "symbol": "NZDUSD=X",
-          "price": 0.5345,
-          "change": 0,
-          "previous": 0.5345,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdcad",
-          "name": "USD / CAD",
-          "symbol": "CAD=X",
-          "price": 1.4423,
-          "change": 0,
-          "previous": 1.4423,
-          "time": 1797631140,
-          "currency": "",
-          "source": "CNBC"
-        },
-        {
-          "id": "usdsek",
-          "name": "USD / SEK",
-          "symbol": "SEK=X",
-          "price": 10.5399,
-          "change": 0,
-          "previous": 10.5399,
-          "time": 1797631200,
-          "currency": "",
-          "source": "CNBC"
-        }
-      ],
-      "available": 12,
-      "fresh": 12,
-      "updatedAt": "2026-12-19T17:56:43.296Z",
+      "updatedAt": "2026-12-19T21:06:49.389Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1472,7 +1331,148 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-19T17:56:43.308Z",
+      "updatedAt": "2026-12-19T21:06:49.425Z",
+      "source": "CNBC",
+      "status": "complete"
+    },
+    "forex": {
+      "quotes": [
+        {
+          "id": "eurusd",
+          "name": "EUR / USD",
+          "symbol": "EURUSD=X",
+          "price": 1.0665,
+          "change": 0,
+          "previous": 1.0665,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "gbpusd",
+          "name": "GBP / USD",
+          "symbol": "GBPUSD=X",
+          "price": 1.2771,
+          "change": 0,
+          "previous": 1.2771,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdjpy",
+          "name": "USD / JPY",
+          "symbol": "JPY=X",
+          "price": 161.78,
+          "change": 0,
+          "previous": 161.78,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdchf",
+          "name": "USD / CHF",
+          "symbol": "CHF=X",
+          "price": 0.8691,
+          "change": 0,
+          "previous": 0.8691,
+          "time": 1797631200,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "audusd",
+          "name": "AUD / USD",
+          "symbol": "AUDUSD=X",
+          "price": 0.646,
+          "change": 0,
+          "previous": 0.646,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdcny",
+          "name": "USD / CNY",
+          "symbol": "CNY=X",
+          "price": 6.703,
+          "change": 0,
+          "previous": 6.703,
+          "time": 1797596280,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdinr",
+          "name": "USD / INR",
+          "symbol": "INR=X",
+          "price": 92.305,
+          "change": 0,
+          "previous": 92.305,
+          "time": 1797588120,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "eurgbp",
+          "name": "EUR / GBP",
+          "symbol": "EURGBP=X",
+          "price": 0.835,
+          "change": 0,
+          "previous": 0.835,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "eurjpy",
+          "name": "EUR / JPY",
+          "symbol": "EURJPY=X",
+          "price": 172.54,
+          "change": 0,
+          "previous": 172.54,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "nzdusd",
+          "name": "NZD / USD",
+          "symbol": "NZDUSD=X",
+          "price": 0.5345,
+          "change": 0,
+          "previous": 0.5345,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdcad",
+          "name": "USD / CAD",
+          "symbol": "CAD=X",
+          "price": 1.4423,
+          "change": 0,
+          "previous": 1.4423,
+          "time": 1797631140,
+          "currency": "",
+          "source": "CNBC"
+        },
+        {
+          "id": "usdsek",
+          "name": "USD / SEK",
+          "symbol": "SEK=X",
+          "price": 10.5399,
+          "change": 0,
+          "previous": 10.5399,
+          "time": 1797631200,
+          "currency": "",
+          "source": "CNBC"
+        }
+      ],
+      "available": 12,
+      "fresh": 12,
+      "updatedAt": "2026-12-19T21:06:49.463Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1624,7 +1624,7 @@
       ],
       "available": 13,
       "fresh": 13,
-      "updatedAt": "2026-12-19T17:56:43.408Z",
+      "updatedAt": "2026-12-19T21:06:49.564Z",
       "source": "CNBC",
       "status": "complete"
     }
