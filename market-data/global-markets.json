@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T03:21:12.299Z",
+  "generatedAt": "2026-12-26T10:29:46.381Z",
   "type": "static-snapshot",
   "groups": {
     "sectors": {
@@ -184,7 +184,7 @@
       ],
       "available": 16,
       "fresh": 16,
-      "updatedAt": "2026-12-26T03:21:12.573Z",
+      "updatedAt": "2026-12-26T10:29:46.642Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -285,7 +285,7 @@
           "price": 60245.04,
           "change": -0.6109834482628917,
           "previous": 60615.39,
-          "time": 1798181103,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -384,14 +384,14 @@
           "price": 3557.737,
           "change": -0.7251395475767697,
           "previous": 3583.724,
-          "time": 1798182000,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         }
       ],
       "available": 18,
       "fresh": 18,
-      "updatedAt": "2026-12-26T03:21:12.732Z",
+      "updatedAt": "2026-12-26T10:29:46.656Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1027,7 +1027,7 @@
       ],
       "available": 57,
       "fresh": 57,
-      "updatedAt": "2026-12-26T03:21:12.993Z",
+      "updatedAt": "2026-12-26T10:29:46.739Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1040,7 +1040,7 @@
           "price": 3651.5,
           "change": 0.9091913999889512,
           "previous": 3618.6,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1051,7 +1051,7 @@
           "price": 42.81,
           "change": 2.399119764632718,
           "previous": 41.807,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1062,7 +1062,7 @@
           "price": 80.63,
           "change": -0.8119079837618504,
           "previous": 81.29,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1073,7 +1073,7 @@
           "price": 90.52,
           "change": -0.1434087148373009,
           "previous": 90.65,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1084,7 +1084,7 @@
           "price": 3.436,
           "change": -3.0200395145357106,
           "previous": 3.543,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1095,7 +1095,7 @@
           "price": 5.5125,
           "change": 0.7493374760120686,
           "previous": 5.4715,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1106,7 +1106,7 @@
           "price": 446,
           "change": -0.22371364653244186,
           "previous": 447,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1117,7 +1117,7 @@
           "price": 1382.5,
           "change": 2.9488420582321817,
           "previous": 1342.9,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1128,7 +1128,7 @@
           "price": 928,
           "change": 1.1333914559720881,
           "previous": 917.6,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1139,7 +1139,7 @@
           "price": 549.75,
           "change": -0.6326253953908734,
           "previous": 553.25,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1150,7 +1150,7 @@
           "price": 1276,
           "change": -0.6423982869379063,
           "previous": 1284.25,
-          "time": 1798070400,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         },
@@ -1161,14 +1161,14 @@
           "price": 17.48,
           "change": -1.0752688172043112,
           "previous": 17.67,
-          "time": 1798242905,
+          "time": 1798156800,
           "currency": "",
           "source": "CNBC"
         }
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-26T03:21:13.116Z",
+      "updatedAt": "2026-12-26T10:29:46.793Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1309,7 +1309,7 @@
       ],
       "available": 12,
       "fresh": 12,
-      "updatedAt": "2026-12-26T03:21:13.117Z",
+      "updatedAt": "2026-12-26T10:29:46.820Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1472,7 +1472,7 @@
       ],
       "available": 14,
       "fresh": 14,
-      "updatedAt": "2026-12-26T03:21:13.119Z",
+      "updatedAt": "2026-12-26T10:29:46.844Z",
       "source": "CNBC",
       "status": "complete"
     },
@@ -1624,7 +1624,7 @@
       ],
       "available": 13,
       "fresh": 13,
-      "updatedAt": "2026-12-26T03:21:13.231Z",
+      "updatedAt": "2026-12-26T10:29:46.996Z",
       "source": "CNBC",
       "status": "complete"
     }
